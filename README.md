@@ -1,3 +1,5 @@
+
+
 # EN|[中文](README_zh.md)
 # Web-scrcpy
 allowing you to control your Android device from a web browser. Web server for scrcpy.
@@ -17,7 +19,7 @@ allowing you to control your Android device from a web browser. Web server for s
 
 ## Contributing
 1. Fork the repo.
-2. Create a new branch: git checkout -b your - branch - name
+2. Create a new branch: `git checkout -b your-branch-name`
 3. Make changes and submit a Pull Request.
 
 ## License
